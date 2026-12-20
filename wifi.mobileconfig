@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- ============ PROFILE WRAPPER ============ -->
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+    <!-- Keep these two the SAME every time you regenerate, so a new file replaces the old one. -->
+    <key>PayloadIdentifier</key>
+    <string>com.example.wifi.home</string>
+    <key>PayloadUUID</key>
+    <string>11111111-2222-3333-4444-555555555555</string>
+
+    <key>PayloadDisplayName</key>
+    <string>YOUR_SSID Wi-Fi</string>
+    <key>PayloadDescription</key>
+    <string>Joins the YOUR_SSID Wi-Fi network automatically.</string>
+    <key>PayloadOrganization</key>
+    <string>Home</string>
+
+    <!-- false = user can delete the profile later -->
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <!-- ============ WI-FI PAYLOAD ============ -->
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <!-- Must be different from the wrapper UUID. Keep it the same across regenerations. -->
+            <key>PayloadIdentifier</key>
+            <string>com.example.wifi.home.network</string>
+            <key>PayloadUUID</key>
+            <string>66666666-7777-8888-9999-000000000000</string>
+            <key>PayloadDisplayName</key>
+            <string>YOUR_SSID</string>
+
+            <!-- Network name (case sensitive) -->
+            <key>SSID_STR</key>
+            <string>YOUR_SSID</string>
+
+            <!-- Password. Change this when your password changes. -->
+            <key>Password</key>
+            <string>YOUR_PASSWORD</string>
+
+            <!-- Security: None, WEP, WPA, WPA2, WPA3, Any -->
+            <key>EncryptionType</key>
+            <string>WPA2</string>
+
+            <!-- Auto-Join: true = joins automatically when in range -->
+            <key>AutoJoin</key>
+            <true/>
+
+            <!-- Hidden network: false = SSID is broadcast -->
+            <key>HIDDEN_NETWORK</key>
+            <false/>
+
+            <!-- Private Wi-Fi Address (iOS 14+):
+                 false = private (randomized) address stays ON
+                 true  = private address is turned OFF for this network -->
+            <key>DisableAssociationMACRandomization</key>
+            <false/>
+
+            <!-- Captive portal bypass: false = normal behavior -->
+            <key>CaptiveBypass</key>
+            <false/>
+
+            <!-- Not a Hotspot 2.0 / Passpoint network -->
+            <key>IsHotspot</key>
+            <false/>
+
+            <!-- HTTP proxy: None, Manual, Auto -->
+            <key>ProxyType</key>
+            <string>None</string>
+
+            <!-- Only used if ProxyType is Manual:
+            <key>ProxyServer</key>
+            <string>proxy.example.com</string>
+            <key>ProxyServerPort</key>
+            <integer>8080</integer>
+            <key>ProxyUsername</key>
+            <string></string>
+            <key>ProxyPassword</key>
+            <string></string>
+            -->
+
+            <!-- Only used if ProxyType is Auto:
+            <key>ProxyPACURL</key>
+            <string>http://example.com/proxy.pac</string>
+            <key>ProxyPACFallbackAllowed</key>
+            <false/>
+            -->
+        </dict>
+    </array>
+
+</dict>
+</plist>

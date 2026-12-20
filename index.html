@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Join Wi-Fi</title>
+<style>
+  :root { --bg:#f5f5f7; --fg:#1d1d1f; --card:#fff; --accent:#0071e3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#000; --fg:#f5f5f7; --card:#1c1c1e; --accent:#0a84ff; }
+  }
+  body { margin:0; font-family:-apple-system,system-ui,sans-serif; background:var(--bg); color:var(--fg);
+         display:flex; min-height:100vh; align-items:center; justify-content:center; padding:16px; box-sizing:border-box; }
+  .card { background:var(--card); border-radius:16px; padding:28px; max-width:360px; width:100%; text-align:center; }
+  h1 { margin:0 0 8px; font-size:22px; }
+  p { margin:8px 0 20px; opacity:.8; line-height:1.4; }
+  a.btn { display:block; background:var(--accent); color:#fff; text-decoration:none; padding:14px; border-radius:12px; font-weight:600; }
+  small { display:block; margin-top:16px; opacity:.7; line-height:1.4; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Join YOUR_SSID</h1>
+  <p>iPhone or iPad: tap the button, choose Allow, then open Settings and tap Profile Downloaded to install.</p>
+  <a class="btn" href="wifi.mobileconfig">Download Wi-Fi profile</a>
+  <small>Android or other devices: ask the host for the password, or scan the Wi-Fi QR code.</small>
+</div>
+</body>
+</html>
